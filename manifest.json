@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "BIBLIA DE ESTUDIO BRIDGE",
+  "short_name": "Biblia BRIDGE",
+  "description": "Lectura y estudio bíblico en español, inglés y ruso.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#081323",
+  "theme_color": "#091426",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
